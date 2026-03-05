@@ -527,7 +527,7 @@ namespace AdvancedTerrain
             effect.Parameters["xWaveLength"].SetValue(0.1f);
             effect.Parameters["xWaveHeight"].SetValue(0.1f);
 
-            effect.Parameters["xCamPos"].SetValue(cameraPosition + new Vector3(1,0,1));
+            effect.Parameters["xCamPos"].SetValue(cameraPosition);
 
             effect.Parameters["xTime"].SetValue(time);
             effect.Parameters["xWindForce"].SetValue(.001f);
